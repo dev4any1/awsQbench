@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="debug" strict="true"
+	name="XMLConfigTest">
+	<Appenders>
+		<Console name="ConsoleAppender" target="SYSTEM_OUT">
+			<PatternLayout
+				pattern="%d{YYYY-MM-dd HH:mm:ss.S} [%t] %-5p %logger{1} - %m%n" />
+		</Console>
+	</Appenders>
+	<Loggers>
+		<Root level="WARN">
+			<AppenderRef ref="ConsoleAppender" />
+		</Root>
+		<Logger name="net.dev4any1.messaging.awsSnsSqsTest" level="INFO" />
+		<Logger name="software.amazon.awssdk" level="INFO" />
+		<Logger name="software.amazon.awssdk.request" level="INFO" />
+		<Logger name="io.netty.handler.logging" level="WARN" />
+		<Logger name="io.netty.handler.codec.http2.Http2FrameLogger"
+			level="WARN" />
+	</Loggers>
+</Configuration>
